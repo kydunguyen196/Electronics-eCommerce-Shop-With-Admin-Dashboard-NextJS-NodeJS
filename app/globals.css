@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: radial-gradient(circle at 0% 0%, #f2f8ff 0%, #eef6ff 42%, #e8f2ff 100%);
+  --surface-1: #ffffff;
+  --surface-2: #f5faff;
+  --surface-accent: #e6f1ff;
+  --brand-50: #eff8ff;
+  --brand-100: #dbeeff;
+  --brand-300: #76b5ff;
+  --brand-500: #1f78ff;
+  --brand-600: #0056c9;
+  --brand-700: #00439c;
+  --text-main: #09213c;
+  --text-muted: #4f6784;
+  --line-soft: rgba(8, 43, 86, 0.12);
+}
+
+* {
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-main);
+}
+
+.page-wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.ocean-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), rgba(245, 250, 255, 0.98));
+  border: 1px solid var(--line-soft);
+  border-radius: 1.25rem;
+  box-shadow: 0 14px 38px rgba(20, 80, 150, 0.11);
+}
+
+.ocean-pill {
+  background: var(--brand-50);
+  color: var(--brand-700);
+  border: 1px solid rgba(30, 120, 255, 0.25);
+  border-radius: 9999px;
+}
+
+.ocean-btn-primary {
+  background: linear-gradient(135deg, var(--brand-500), var(--brand-600));
+  color: #fff;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 10px 22px rgba(0, 86, 201, 0.32);
+}
+
+.ocean-btn-primary:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+}
+
+.ocean-btn-secondary {
+  background: #fff;
+  color: var(--brand-600);
+  border: 1px solid rgba(0, 86, 201, 0.24);
+  border-radius: 0.9rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.ocean-btn-secondary:hover {
+  background: var(--brand-50);
+  transform: translateY(-1px);
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.floating-drift {
+  animation: drift 6s ease-in-out infinite;
+}
+
+.range{
+    --range-shdw: var(--brand-500);
+}
+
+.checkbox:checked, .checkbox[checked="true"], .checkbox[aria-checked="true"] {
+    background-repeat: no-repeat;
+    animation: checkmark var(--animation-input, 0.2s) ease-out;
+    background-color: var(--brand-500);
+    background-image: linear-gradient(-45deg, transparent 65%, var(--brand-500) 65.99%),
+      linear-gradient(45deg, transparent 75%, var(--brand-500) 75.99%),
+      linear-gradient(-45deg, var(--brand-500) 40%, transparent 40.99%),
+      linear-gradient(
+        45deg,
+        var(--brand-500) 30%,
+        white 30.99%,
+        white 40%,
+        transparent 40.99%
+      ),
+      linear-gradient(-45deg, white 50%, var(--brand-500) 50.99%);
+}
